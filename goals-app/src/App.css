@@ -1,0 +1,176 @@
+.app {
+  max-width: 760px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+.add-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.add-form input,
+.add-form button {
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.add-form input[type='text'] {
+  flex: 1;
+  min-width: 180px;
+  border: 1px solid #ccc;
+}
+
+.add-form input[type='date'] {
+  border: 1px solid #ccc;
+}
+
+.add-form button {
+  background: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filters button {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.filters button.active {
+  background: #2196f3;
+  color: white;
+  border-color: #2196f3;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.list li.done .goal-title {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.list li.overdue {
+  background: #fff4f4;
+}
+
+.goal-body {
+  flex: 1;
+}
+
+.goal-title {
+  cursor: pointer;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.edit-input {
+  width: 100%;
+  padding: 4px 8px;
+  font-size: 14px;
+}
+
+.goal-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #666;
+  margin: 4px 0;
+}
+
+.overdue-label {
+  color: #e53935;
+  font-weight: bold;
+}
+
+.progress-value {
+  font-weight: bold;
+  color: #1976d2;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #42a5f5, #1e88e5);
+  transition: width 0.2s;
+}
+
+.list li.done .progress-fill {
+  background: #66bb6a;
+}
+
+.progress-slider {
+  width: 100%;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #e53935;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.empty {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid #ddd;
+  font-size: 14px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.clear-btn {
+  padding: 6px 12px;
+  background: #e53935;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
